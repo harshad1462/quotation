@@ -30,3 +30,9 @@ Professional quotation generator for interior design and construction projects.
 ### Setup Steps
 
 1. Clone the repository:
+cd quotation-generator
+
+# Install dependencies (recreates vendor folder)
+composer install
+
+# Done! Ready to use
