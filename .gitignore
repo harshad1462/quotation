@@ -1,0 +1,24 @@
+# Dependencies
+/vendor/
+
+# Environment files
+.env
+.env.backup
+
+# IDE files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
